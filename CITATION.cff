@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this evaluator in a research workflow, please cite the repository."
+title: "EEG Operating Point Evaluator"
+authors:
+  - family-names: "Pallapothu"
+    given-names: "Raghav"
+year: 2026
+license: "MIT"
+keywords:
+  - EEG
+  - seizure detection
+  - event-level evaluation
+  - false alarms per hour
+  - cross-site validation

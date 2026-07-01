@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eeg-operating-point-evaluator"
+version = "0.1.0"
+description = "Event-level evaluation utilities for EEG seizure-detector scores"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+  { name = "Raghav Pallapothu" }
+]
+keywords = [
+  "EEG",
+  "seizure detection",
+  "event-level evaluation",
+  "clinical AI",
+  "cross-site validation"
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Medical Science Apps."
+]
+
+[project.scripts]
+eeg-eval = "eeg_eval:main"
+
+[tool.setuptools]
+py-modules = ["eeg_eval"]
